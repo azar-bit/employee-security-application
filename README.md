@@ -1,3 +1,7 @@
+# employee-security-application
+springboot-employee-management
+>>>>>>> 72c4dc7ed3a77b9927e2c78ef8d02c3554fec01e
+=======
 # Employee Application
 
 A Spring Boot-based employee management application with JWT authentication and role-based access control.
@@ -175,3 +179,7 @@ src/
 ## License
 
 This project is licensed under the MIT License.
+=======
+# employee-security-application
+springboot-employee-management
+>>>>>>> 72c4dc7ed3a77b9927e2c78ef8d02c3554fec01e
